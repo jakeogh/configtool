@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "configtool"
-version = "1!0.0.1788850596"
+version = "1!0.0.1792350379"
 description = "Short explination of what it does _here_"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -12,10 +12,10 @@ authors = [
 dependencies = [
     "click",
     "asserttool @ git+https://github.com/jakeogh/asserttool@4bd23a06c2161e488415acde89c29537e6720cc1",
-    "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@0308bf2e30095ce9c87a083e1f013731827e60aa",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@4bc98af7590652693aef664af7485acde40688c2",
-    "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@872a0c9e578e207ac1340987fb551381d17030db",
-    "timetool @ git+https://github.com/jakeogh/timetool@9152c53f8d438ad6fbc73116bba0e9b1d888b666",
+    "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@9745b515e7beaaa046f802b5b3ad516720fc2475",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@999e9c509115b90ab0149b0b611c0ca90a7baa85",
+    "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@0d002f4b72955fdb23c1cd227d8c5022b65f7d71",
+    "timetool @ git+https://github.com/jakeogh/timetool@715142c283d371c09f92df7f85f1a3cc0fdd8378",
 ]
 license = "ISC"
 requires-python = ">=3.11"
