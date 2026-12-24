@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "configtool"
-version = "1!0.0.1798138185"
+version = "1!0.0.1798138238"
 description = "Short explination of what it does _here_"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -15,7 +15,7 @@ dependencies = [
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
     "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
     "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@5252590bd6179039b0c31c790d2034a59ba337d2",
-    "timetool @ git+https://github.com/jakeogh/timetool@562caf71906366c46f026508e63ecf7e31d21c00",
+    "timetool @ git+https://github.com/jakeogh/timetool@3ba64322b7fe593b9de7d1f581c53caab151edbd",
 ]
 license = "ISC"
 requires-python = ">=3.11"
