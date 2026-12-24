@@ -4,18 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "configtool"
-version = "1!0.0.1798138054"
+version = "1!0.0.1798138138"
 description = "Short explination of what it does _here_"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
     "click",
-    "asserttool @ git+https://github.com/jakeogh/asserttool@bfde02dad9bc7f1423b70febf80c2f1780a20624",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@2b030c889bcc78a778380d99ec9a16db0c1d2f97",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
-    "clicktool @ git+https://github.com/jakeogh/clicktool@b23b11ec9d4eb7e7b15e19975dfda5da1e31eefb",
+    "clicktool @ git+https://github.com/jakeogh/clicktool@9a6c4d309734ffa9b4b745524a54412df9560ec4",
     "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@5252590bd6179039b0c31c790d2034a59ba337d2",
-    "timetool @ git+https://github.com/jakeogh/timetool@0f67d29a48e891ad63247970287aae186e9c0c5e",
+    "timetool @ git+https://github.com/jakeogh/timetool@dd8dbf1644f19670a3326388efc2113f367efacb",
 ]
 license = "ISC"
 requires-python = ">=3.11"
