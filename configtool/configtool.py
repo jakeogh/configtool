@@ -112,7 +112,7 @@ def click_read_config(
         if config_mtime == last_mtime:
             raise ConfigUnchangedError
 
-    cfg.parent.mkdir(exist_ok=True)
+    cfg.parent.mkdir(parents=True, exist_ok=True)
     ic(cfg)
 
     rv = read_config(path=cfg, keep_case=keep_case)
@@ -191,7 +191,7 @@ def click_write_config_entry(
     )
     ic(cfg)
 
-    cfg.parent.mkdir(exist_ok=True)
+    cfg.parent.mkdir(parents=True, exist_ok=True)
     write_config_entry(
         path=cfg,
         section=section,
@@ -274,7 +274,6 @@ def add(
 
     # ic(dir(ctx))
 
-    global APP_NAME
     config, config_mtime = click_read_config(
         click_instance=click,
         app_name=APP_NAME,
@@ -315,7 +314,6 @@ def show(
 
     # ic(dir(ctx))
 
-    global APP_NAME
     config, config_mtime = click_read_config(
         click_instance=click,
         app_name=APP_NAME,
