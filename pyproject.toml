@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "configtool"
-version = "1!0.0.1798138031"
+version = "1!0.0.1798138054"
 description = "Short explination of what it does _here_"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -14,7 +14,7 @@ dependencies = [
     "asserttool @ git+https://github.com/jakeogh/asserttool@bfde02dad9bc7f1423b70febf80c2f1780a20624",
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
     "clicktool @ git+https://github.com/jakeogh/clicktool@b23b11ec9d4eb7e7b15e19975dfda5da1e31eefb",
-    "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@0d002f4b72955fdb23c1cd227d8c5022b65f7d71",
+    "retry-on-exception @ git+https://github.com/jakeogh/retry-on-exception@5252590bd6179039b0c31c790d2034a59ba337d2",
     "timetool @ git+https://github.com/jakeogh/timetool@0f67d29a48e891ad63247970287aae186e9c0c5e",
 ]
 license = "ISC"
